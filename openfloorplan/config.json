@@ -1,0 +1,17 @@
+{
+  "name": "OpenFloorPlan",
+  "version": "1.0.0",
+  "slug": "openfloorplan",
+  "description": "Interactive 2D/3D floor plan visualization integrated with Home Assistant",
+  "arch": ["amd64", "armv7", "armhf", "aarch64"],
+  "startup": "services",
+  "boot": "auto",
+  "ports": {
+    "80/tcp": 9615
+  },
+  "webui": "http://[HOST]:[PORT:80]",
+  "map": ["config:rw", "share:rw"],
+  "options": {},
+  "schema": {},
+  "image": "ghcr.io/badou119/openfloorplan:latest"
+}
